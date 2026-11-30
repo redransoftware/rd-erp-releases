@@ -1,21 +1,27 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "dbVersion": 54,
   "minVersion": "0.1.0",
   "modulos": [
     "VENTAS",
     "COMPRAS",
     "ALMACEN",
+    "TRAZABILIDAD",
+    "FABRICACION",
     "TALLER_SAT",
     "TPV",
+    "TESORERIA",
+    "RIESGO",
+    "CRM",
+    "CONTABILIDAD",
     "INFORMES",
     "ETIQUETAS",
     "SISTEMA"
   ],
   "fecha": "2026-11-30",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.0/rd-erp-update-demo-taller-0.2.0.zip",
-  "sha256": "f5eeac6368dd9da10156db49405e16706f4743b4689b183101a61909e4e14b15",
-  "notas": "Formas de pago y migración V54"
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.1/rd-erp-update-0.2.1.zip",
+  "sha256": "2fe16233337e0f21fa90b8f8613159bd74a613f9cdf3c087f560ea9cca6f175b",
+  "notas": "Actualizaciones: pantalla y configuracion del updater; Crear instalacion solo en desarrollo"
 }
