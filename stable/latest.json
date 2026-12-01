@@ -1,7 +1,7 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "dbVersion": 54,
   "minVersion": "0.1.0",
   "modulos": [
@@ -20,8 +20,8 @@
     "ETIQUETAS",
     "SISTEMA"
   ],
-  "fecha": "2026-11-30",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.1/rd-erp-update-0.2.1.zip",
-  "sha256": "2fe16233337e0f21fa90b8f8613159bd74a613f9cdf3c087f560ea9cca6f175b",
-  "notas": "Actualizaciones: pantalla y configuracion del updater; Crear instalacion solo en desarrollo"
+  "fecha": "2026-12-01",
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.2/rd-erp-update-0.2.2.zip",
+  "sha256": "d5f8818f8c71bd90128fb74f3d7fb188ffdfdf80ec7681af240d469cdae66b65",
+  "notas": "Seguimiento publico configurable desde la app; actualizaciones y seguridad"
 }
