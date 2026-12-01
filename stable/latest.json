@@ -1,7 +1,7 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.2.5",
+  "version": "0.2.7",
   "dbVersion": 54,
   "minVersion": "0.1.0",
   "modulos": [
@@ -21,7 +21,7 @@
     "SISTEMA"
   ],
   "fecha": "2026-12-01",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.5/rd-erp-update-0.2.5.zip",
-  "sha256": "a4e3d9f130c01d3741eaaa3ebad9b25b5cee97b804b3a6176ee4cd52b7b2a81d",
-  "notas": "Importar licencia ampliada y aplicar modulos sin reinstalar"
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.7/rd-erp-update-0.2.7.zip",
+  "sha256": "dee6fc55c45235d01e84414abca8165b9e71b3200b6d8cf6415a93db388457d2",
+  "notas": "Recibos cobrados, lista de clientes y cobros parciales"
 }
