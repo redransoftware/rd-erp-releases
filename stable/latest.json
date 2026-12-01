@@ -1,7 +1,7 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "dbVersion": 54,
   "minVersion": "0.1.0",
   "modulos": [
@@ -21,7 +21,7 @@
     "SISTEMA"
   ],
   "fecha": "2026-12-01",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.2/rd-erp-update-0.2.2.zip",
-  "sha256": "d5f8818f8c71bd90128fb74f3d7fb188ffdfdf80ec7681af240d469cdae66b65",
-  "notas": "Seguimiento publico configurable desde la app; actualizaciones y seguridad"
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.4/rd-erp-update-0.2.4.zip",
+  "sha256": "c0f8a31e51b807f7165e7e4763bc088b4c7f91113a58344881a956825ac29718",
+  "notas": "Avisos por email o WhatsApp y factura visible pendiente/pagada"
 }
