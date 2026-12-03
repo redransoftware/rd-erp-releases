@@ -1,8 +1,8 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.2.7",
-  "dbVersion": 54,
+  "version": "0.4.3",
+  "dbVersion": 59,
   "minVersion": "0.1.0",
   "modulos": [
     "VENTAS",
@@ -20,8 +20,8 @@
     "ETIQUETAS",
     "SISTEMA"
   ],
-  "fecha": "2026-12-01",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.2.7/rd-erp-update-0.2.7.zip",
-  "sha256": "dee6fc55c45235d01e84414abca8165b9e71b3200b6d8cf6415a93db388457d2",
-  "notas": "Recibos cobrados, lista de clientes y cobros parciales"
+  "fecha": "2026-12-03",
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.4.3/rd-erp-update-0.4.3.zip",
+  "sha256": "f426995544afdb9cb03e5db5caef1b27116795785c2b03c3259989207afb269a",
+  "notas": "Mermas TPV: foto o comentario en importes altos y alertas mensuales por articulo"
 }
