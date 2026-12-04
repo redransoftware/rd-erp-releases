@@ -1,7 +1,7 @@
 {
   "producto": "RD-ERP",
   "canal": "stable",
-  "version": "0.4.3",
+  "version": "0.5.0",
   "dbVersion": 59,
   "minVersion": "0.1.0",
   "modulos": [
@@ -20,8 +20,8 @@
     "ETIQUETAS",
     "SISTEMA"
   ],
-  "fecha": "2026-12-03",
-  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.4.3/rd-erp-update-0.4.3.zip",
-  "sha256": "f426995544afdb9cb03e5db5caef1b27116795785c2b03c3259989207afb269a",
-  "notas": "Mermas TPV: foto o comentario en importes altos y alertas mensuales por articulo"
+  "fecha": "2026-12-04",
+  "url": "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.5.0/rd-erp-update-0.5.0.zip",
+  "sha256": "c4264c41b9c156d86b81706818bc48992f9851bae4b128f439fbeba3866f6b67",
+  "notas": "Buscador global de articulos, clientes y proveedores con F2 o doble clic"
 }
