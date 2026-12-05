@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.9.0",
+    "version":  "0.9.1",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-05",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.9.0/rd-erp-update-0.9.0.zip",
-    "sha256":  "9401675625760546ac19ce9a2ff97089b2619cc882f9ef65637fb8fb1c040098",
-    "notas":  "Instalacion de actualizaciones desde Sistema -\u003e Actualizaciones y aviso visual y sonoro a todos los camareros cuando cocina o barra marca una linea como lista en Hosteleria: panel Listos para servir, badge por mesa, toast y sonido. Incluye las vistas de Hosteleria por rol, clientes y factura desde ticket, reset demo y TESORERIA en el pack de Hosteleria."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.9.1/rd-erp-update-0.9.1.zip",
+    "sha256":  "cf493ff32f0f775c939831ad207bededfacb8fd9766b83f28ba45f73d28c3f98",
+    "notas":  "Factura desde ticket aunque la factura directa de Ventas este desactivada; alta de cliente nuevo desde la propia factura; PIN de operario al cobrar en barra y aviso Cobro sin PIN si no hay ninguno configurado. Incluye el aviso visual y sonoro a todos los camareros cuando cocina o barra marca una linea como lista."
 }
