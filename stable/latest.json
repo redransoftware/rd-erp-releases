@@ -22,6 +22,6 @@
                 ],
     "fecha":  "2026-12-05",
     "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.8.0/rd-erp-update-0.8.0.zip",
-    "sha256":  "80445f9a8c3ece8e97e2c18009b7e15813f40a7127938782b3f6e85b30d43b5a",
+    "sha256":  "3ccbbb85baf869e09cfdacb4f207213ef2628c281909b6a53e88555e079bc6f3",
     "notas":  "Instalacion de actualizaciones desde Sistema -\u003e Actualizaciones: descarga, comprobacion SHA-256, copia de seguridad, reinicio automatico y vuelta atras. Incluye las vistas de Hosteleria por rol, clientes y factura desde ticket, reset demo y TESORERIA en el pack de Hosteleria."
 }
