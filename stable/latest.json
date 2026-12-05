@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.6.0",
-    "dbVersion":  60,
+    "version":  "0.7.0",
+    "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-04",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.6.0/rd-erp-update-0.6.0.zip",
-    "sha256":  "25c13aaddc60983fa5f172c385053b3a1473ce9ce647ed603809282f3e14c80a",
-    "notas":  "Filtro por familia en el TPV, cajas separadas por perfil (Hostelería solo BAR, Taller solo TALLER, Tienda solo TIENDA) y operarios con PIN de 4-6 dígitos para identificar cada venta. Migración V60."
+    "fecha":  "2026-12-05",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.7.0/rd-erp-update-0.7.0.zip",
+    "sha256":  "d6d2c11f4581acab02bba1d733a4692fa845aee005753fdae6c64d6997dee345",
+    "notas":  "Vistas de Hostelería por rol (Sala/Camarero, Barra, Cocina y Administración), comentarios por línea para cocina/barra, clientes y factura desde ticket, reset de datos de prueba en modo demo y TESORERIA en el pack de Hostelería. Migración V61."
 }
