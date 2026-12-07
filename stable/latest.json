@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.9.1",
+    "version":  "0.9.2",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-05",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.9.1/rd-erp-update-0.9.1.zip",
-    "sha256":  "cf493ff32f0f775c939831ad207bededfacb8fd9766b83f28ba45f73d28c3f98",
-    "notas":  "Factura desde ticket aunque la factura directa de Ventas este desactivada; alta de cliente nuevo desde la propia factura; PIN de operario al cobrar en barra y aviso Cobro sin PIN si no hay ninguno configurado. Incluye el aviso visual y sonoro a todos los camareros cuando cocina o barra marca una linea como lista."
+    "fecha":  "2026-12-07",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.9.2/rd-erp-update-0.9.2.zip",
+    "sha256":  "c92887c73b8bcf17a763804d5426464c5f446934788d42ca0a5ec9d2d7727fa6",
+    "notas":  "La cabecera muestra el usuario que ha iniciado la sesion tambien en movil, para identificar de quien es cada telefono o tablet. Incluye las correcciones de 0.9.1: factura desde ticket aunque la factura directa de Ventas este desactivada, alta de cliente nuevo desde la factura y PIN de operario al cobrar en barra."
 }
