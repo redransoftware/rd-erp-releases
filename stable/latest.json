@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.10.0",
+    "version":  "0.10.1",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-11",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.0/rd-erp-update-0.10.0.zip",
-    "sha256":  "caa7214a8241fe06b6fe785c0c415bce49fbf451c7828f6c6886e11cc7d9446b",
-    "notas":  "Taller: el TPV solo vende recambios y material con stock; los servicios y la mano de obra se facturan desde el parte. Cocina/Barra y KDS solo aparecen en Hosteleria. Mantiene el usuario de sesion visible en movil, la factura desde ticket, el alta rapida de cliente y el PIN de operario al cobrar."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.1/rd-erp-update-0.10.1.zip",
+    "sha256":  "22e494a3ee959ae0f7fab5b765af5e5ce23d67cfb7a2900e71e7341778a7d6e4",
+    "notas":  "El desplegable de caja solo muestra las cajas del perfil efectivo; si la instalacion es TODO/PERSONALIZADO pero la licencia coincide con un pack, se usa el perfil de la licencia (Taller solo cajas TALLER). Mantiene 0.10.0: TPV Taller solo recambios/material, Cocina/Barra solo Hosteleria, usuario de sesion en movil, factura desde ticket, alta de cliente y PIN."
 }
