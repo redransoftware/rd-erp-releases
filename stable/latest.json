@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.10.1",
+    "version":  "0.10.2",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-11",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.1/rd-erp-update-0.10.1.zip",
-    "sha256":  "22e494a3ee959ae0f7fab5b765af5e5ce23d67cfb7a2900e71e7341778a7d6e4",
-    "notas":  "El desplegable de caja solo muestra las cajas del perfil efectivo; si la instalacion es TODO/PERSONALIZADO pero la licencia coincide con un pack, se usa el perfil de la licencia (Taller solo cajas TALLER). Mantiene 0.10.0: TPV Taller solo recambios/material, Cocina/Barra solo Hosteleria, usuario de sesion en movil, factura desde ticket, alta de cliente y PIN."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.2/rd-erp-update-0.10.2.zip",
+    "sha256":  "3c4f34f26666882b6be115ecec6e4a8e01a72ac4ef81988b763a59a492364bdc",
+    "notas":  "En articulos, Elaborado por receta y destino cocina/barra solo aparecen en los perfiles que los usan: Hosteleria/Todo/retail con TPV para receta, Hosteleria/Todo con caja BAR para destino. En Taller/SAT/Fabricante/Distribucion se ocultan; en Taller el TPV solo vende material y los servicios van por el parte. Mantiene 0.10.1: perfil efectivo por licencia y solo cajas del perfil."
 }
