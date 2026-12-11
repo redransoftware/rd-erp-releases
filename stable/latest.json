@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.10.3",
+    "version":  "0.10.4",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-11",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.3/rd-erp-update-0.10.3.zip",
-    "sha256":  "c13f4a0fe8928475a1f977dee30ede225dcaa01027017eea0710dd086e50cc1a",
-    "notas":  "Articulos aislados por modulo: Taller -\u003e Articulos usa un formulario propio sin Elaborado por receta, sin destino Cocina/Barra y sin boton de receta. En Taller/SAT, Maestros -\u003e Articulos se sustituye por Taller -\u003e Articulos. Mantiene 0.10.2: receta/destino ocultos en Taller/SAT/Fabricante/Distribucion y perfil efectivo por licencia."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.4/rd-erp-update-0.10.4.zip",
+    "sha256":  "26b0de95cb280a07c308b0832dbdb146aa512cac00ed3910e190d7bde4169925",
+    "notas":  "Primer arranque de una instalacion nueva: el perfil y los modulos elegidos en config/instalacion.json se aplican automaticamente si la base esta en TODO. Una Tienda nace como Tienda sin Hosteleria; Taller sin cajas de bar. Mantiene 0.10.3: articulos aislados, perfil efectivo por licencia y cajas del perfil."
 }
