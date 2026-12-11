@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.10.2",
+    "version":  "0.10.3",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-11",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.2/rd-erp-update-0.10.2.zip",
-    "sha256":  "3c4f34f26666882b6be115ecec6e4a8e01a72ac4ef81988b763a59a492364bdc",
-    "notas":  "En articulos, Elaborado por receta y destino cocina/barra solo aparecen en los perfiles que los usan: Hosteleria/Todo/retail con TPV para receta, Hosteleria/Todo con caja BAR para destino. En Taller/SAT/Fabricante/Distribucion se ocultan; en Taller el TPV solo vende material y los servicios van por el parte. Mantiene 0.10.1: perfil efectivo por licencia y solo cajas del perfil."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.3/rd-erp-update-0.10.3.zip",
+    "sha256":  "c13f4a0fe8928475a1f977dee30ede225dcaa01027017eea0710dd086e50cc1a",
+    "notas":  "Articulos aislados por modulo: Taller -\u003e Articulos usa un formulario propio sin Elaborado por receta, sin destino Cocina/Barra y sin boton de receta. En Taller/SAT, Maestros -\u003e Articulos se sustituye por Taller -\u003e Articulos. Mantiene 0.10.2: receta/destino ocultos en Taller/SAT/Fabricante/Distribucion y perfil efectivo por licencia."
 }
