@@ -22,6 +22,6 @@
                 ],
     "fecha":  "2026-12-12",
     "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.11.0/rd-erp-update-0.11.0.zip",
-    "sha256":  "5725ee5da787a3bbb0e592f899001528efbe7d492971f7de4e2078d18f5735fa",
+    "sha256":  "77d345ec784ff91254c27d10bd9f0fc0bb583bbf09050f4b3559100cb80af1af",
     "notas":  "RD-ERP 0.11.0\n\n- CRM incluido en el pack Almacén / Distribución.\n- TESORERIA incluida en todos los packs comerciales.\n- VENTAS incluida en Hostelería, Supermercado y Tienda para facturar tickets.\n- Kiosko se retira como perfil comercial: se monta como Tienda con un usuario limitado al TPV. KIOSKO queda como alias de TIENDA.\n- Instalación de cliente: corregido el falso error de generación por $LASTEXITCODE al invocar scripts hijos.\n"
 }
