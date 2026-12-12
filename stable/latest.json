@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.10.4",
+    "version":  "0.11.0",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-11",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.10.4/rd-erp-update-0.10.4.zip",
-    "sha256":  "26b0de95cb280a07c308b0832dbdb146aa512cac00ed3910e190d7bde4169925",
-    "notas":  "Primer arranque de una instalacion nueva: el perfil y los modulos elegidos en config/instalacion.json se aplican automaticamente si la base esta en TODO. Una Tienda nace como Tienda sin Hosteleria; Taller sin cajas de bar. Mantiene 0.10.3: articulos aislados, perfil efectivo por licencia y cajas del perfil."
+    "fecha":  "2026-12-12",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.11.0/rd-erp-update-0.11.0.zip",
+    "sha256":  "5725ee5da787a3bbb0e592f899001528efbe7d492971f7de4e2078d18f5735fa",
+    "notas":  "RD-ERP 0.11.0\n\n- CRM incluido en el pack Almacén / Distribución.\n- TESORERIA incluida en todos los packs comerciales.\n- VENTAS incluida en Hostelería, Supermercado y Tienda para facturar tickets.\n- Kiosko se retira como perfil comercial: se monta como Tienda con un usuario limitado al TPV. KIOSKO queda como alias de TIENDA.\n- Instalación de cliente: corregido el falso error de generación por $LASTEXITCODE al invocar scripts hijos.\n"
 }
