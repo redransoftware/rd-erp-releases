@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.14.0",
-    "dbVersion":  62,
+    "version":  "0.15.0",
+    "dbVersion":  63,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-14",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.14.0/rd-erp-update-0.14.0.zip",
-    "sha256":  "2c708a98a6c0779d39c08462c3a5330350928632f049f43e96b1fed9524e34ec",
-    "notas":  "RD-ERP 0.14.0\n\n- Cuenta contable opcional en proveedores, elegida del plan contable (grupos 40 y 41).\n- Se usa en los asientos automáticos de facturas de compra y pagos; si está vacía se usa la cuenta genérica 400.\n- Validación contra contabilidad.cuenta y ayuda para tener una subcuenta por proveedor.\n- Se mantienen CIF/NIF, apellidos y las pantallas de agentes, transportistas y almacenes.\n"
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.15.0/rd-erp-update-0.15.0.zip",
+    "sha256":  "5792756e73172b219d2e400cb5362364edf7a0ef6cdbd88305c1dea9479f7b80",
+    "notas":  "RD-ERP 0.15.0\n\n- Riesgo configurable por cliente: días de aviso y bloqueo, y bloqueo automático opcional.\n- Configuración global en Riesgo → Configuración (por defecto 15/50 y activado).\n- La pasada avisa primero y bloquea después, aplicando los días de cada cliente.\n- Panel de riesgo con filtros por cliente, estado y solo vencidos.\n- Migración V63 añade dias_aviso, dias_bloqueo y bloqueo_auto a clientes.\n- Pruebas smoke-ventas y smoke-maestros.\n"
 }
