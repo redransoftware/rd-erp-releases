@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.11.0",
+    "version":  "0.12.0",
     "dbVersion":  61,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-12",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.11.0/rd-erp-update-0.11.0.zip",
-    "sha256":  "77d345ec784ff91254c27d10bd9f0fc0bb583bbf09050f4b3559100cb80af1af",
-    "notas":  "RD-ERP 0.11.0\n\n- CRM incluido en el pack Almacén / Distribución.\n- TESORERIA incluida en todos los packs comerciales.\n- VENTAS incluida en Hostelería, Supermercado y Tienda para facturar tickets.\n- Kiosko se retira como perfil comercial: se monta como Tienda con un usuario limitado al TPV. KIOSKO queda como alias de TIENDA.\n- Instalación de cliente: corregido el falso error de generación por $LASTEXITCODE al invocar scripts hijos.\n"
+    "fecha":  "2026-12-14",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.12.0/rd-erp-update-0.12.0.zip",
+    "sha256":  "adbacd2a4d298319f8eeee47efa602f94ed6b52f69c34516e9a585bcd6dc50ea",
+    "notas":  "RD-ERP 0.12.0\n\n- Nuevas pantallas Maestros → Agentes, Transportistas y Almacenes, con alta, edición y baja segura.\n- Agente y transportista se seleccionan en clientes y proveedores; el almacén se selecciona en artículos.\n- Los campos de agente, transportista y almacén dejan de ser números libres y pasan a desplegables.\n- La importación ETL de clientes y proveedores admite el transportista.\n- Sin migración nueva: se reutilizan gestion.agente, gestion.transpor y gestion.almacen (dbVersion 61).\n- Prueba nueva smoke-maestros.ps1 con 17 comprobaciones.\n"
 }
