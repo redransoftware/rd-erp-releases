@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.13.0",
+    "version":  "0.14.0",
     "dbVersion":  62,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-14",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.13.0/rd-erp-update-0.13.0.zip",
-    "sha256":  "5b70a87c412fa3d49c94f524698a7000b59178287f2a89858eec332a91759bf2",
-    "notas":  "RD-ERP 0.13.0\n\n- Etiqueta CIF / NIF en clientes, agentes, proveedores y transportistas.\n- Campo Apellidos para autónomos y personas físicas en los cuatro maestros.\n- Migración V62: apellidos en gestion.agente, gestion.proveedo y gestion.transpor; clientes ya lo tenía.\n- Búsqueda por apellidos y ETL con apellidos.\n- Se mantienen las pantallas de Agentes, Transportistas y Almacenes de 0.12.0.\n"
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.14.0/rd-erp-update-0.14.0.zip",
+    "sha256":  "2c708a98a6c0779d39c08462c3a5330350928632f049f43e96b1fed9524e34ec",
+    "notas":  "RD-ERP 0.14.0\n\n- Cuenta contable opcional en proveedores, elegida del plan contable (grupos 40 y 41).\n- Se usa en los asientos automáticos de facturas de compra y pagos; si está vacía se usa la cuenta genérica 400.\n- Validación contra contabilidad.cuenta y ayuda para tener una subcuenta por proveedor.\n- Se mantienen CIF/NIF, apellidos y las pantallas de agentes, transportistas y almacenes.\n"
 }
