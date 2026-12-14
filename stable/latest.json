@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.16.0",
-    "dbVersion":  63,
+    "version":  "0.17.0",
+    "dbVersion":  64,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-14",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.16.0/rd-erp-update-0.16.0.zip",
-    "sha256":  "5308b3671cccde0fe2f54bb84680bc896875486f28d5f4eb268419212e24eaf0",
-    "notas":  "RD-ERP 0.16.0\n\n- Ficha de cliente agrupada en Datos generales, Datos financieros y Riesgos.\n- La misma agrupación se muestra en el formulario de alta/edición y en la ficha de detalle.\n- Riesgo actual en solo lectura al editar un cliente.\n- Sin migración nueva (dbVersion 63).\n"
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.17.0/rd-erp-update-0.17.0.zip",
+    "sha256":  "bf7731f9489fdf130482f38accca970fd97506ef56c296e9bb3513fd9c5789c1",
+    "notas":  "RD-ERP 0.17.0\n\n- Rappels a clientes (Fase 1): pantalla Ventas → Rappels.\n- Base neta del periodo (facturas menos rectificativas, sin rappels anteriores) e IVA medio ponderado.\n- Porcentaje o importe fijo, con límites y validaciones.\n- Genera factura rectificativa negativa (supedido RAPPEL), recibo negativo que reduce la deuda/riesgo y asiento 709/477/430.\n- PDF de la factura de rappel.\n- Migración V64: tabla gestion.rappel y cuenta contable 709.\n- Prueba smoke-rappels.ps1 (12 comprobaciones).\n"
 }
