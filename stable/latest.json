@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.15.0",
+    "version":  "0.16.0",
     "dbVersion":  63,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-14",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.15.0/rd-erp-update-0.15.0.zip",
-    "sha256":  "5792756e73172b219d2e400cb5362364edf7a0ef6cdbd88305c1dea9479f7b80",
-    "notas":  "RD-ERP 0.15.0\n\n- Riesgo configurable por cliente: días de aviso y bloqueo, y bloqueo automático opcional.\n- Configuración global en Riesgo → Configuración (por defecto 15/50 y activado).\n- La pasada avisa primero y bloquea después, aplicando los días de cada cliente.\n- Panel de riesgo con filtros por cliente, estado y solo vencidos.\n- Migración V63 añade dias_aviso, dias_bloqueo y bloqueo_auto a clientes.\n- Pruebas smoke-ventas y smoke-maestros.\n"
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.16.0/rd-erp-update-0.16.0.zip",
+    "sha256":  "5308b3671cccde0fe2f54bb84680bc896875486f28d5f4eb268419212e24eaf0",
+    "notas":  "RD-ERP 0.16.0\n\n- Ficha de cliente agrupada en Datos generales, Datos financieros y Riesgos.\n- La misma agrupación se muestra en el formulario de alta/edición y en la ficha de detalle.\n- Riesgo actual en solo lectura al editar un cliente.\n- Sin migración nueva (dbVersion 63).\n"
 }
