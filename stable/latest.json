@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.19.0",
-    "dbVersion":  65,
+    "version":  "0.20.0",
+    "dbVersion":  66,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-15",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.19.0/rd-erp-update-0.19.0.zip",
-    "sha256":  "e2a47a27744412c88cf76f2fbd09962368a876fe1d4f99d5d481cae746dc602c",
-    "notas":  "RD-ERP 0.19.0\n\n- Nueva pantalla Sistema → Empresa (solo ADMIN) para editar los datos fiscales del cliente: razón social, CIF/NIF, dirección, contacto y datos registrales.\n- Logo de empresa PNG/JPG (máx. 2 MB) configurable desde Sistema → Empresa, con vista previa y opción de quitarlo.\n- El logo aparece en la cabecera de facturas, presupuestos y documento de pago de taller, informes, libros contables y cuentas anuales.\n- Los datos de empresa se usan también en el aviso legal configurable.\n- Corregido el título «DETALLE DEL PRESUPUESTO» del presupuesto de taller, que quedaba tapado por la tabla.\n- Migración V65: columnas logo y logo_content_type en gestion.empresa (dbVersion 65)."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.20.0/rd-erp-update-0.20.0.zip",
+    "sha256":  "f2275c4d2bdbef93edb42a53b3d589955fe7563e1be47d6d6b2e48c504f02d02",
+    "notas":  "RD-ERP 0.20.0\n\n- Nueva pantalla Sistema → Copias de seguridad (solo ADMIN) con botón Añadir tarea de backup.\n- Varias tareas programadas con nombre, día/hora de inicio, repetición (diaria, días de la semana, semanal, mensual o anual), ruta propia y retención por días.\n- Las copias de cada tarea se guardan como backup-\u003cbase\u003e-t\u003cid\u003e-\u003cfecha\u003e.dump y las anteriores a los días configurados se eliminan automáticamente.\n- Planificador interno que ejecuta pg_dump mientras el ERP está arrancado; incluye editar, eliminar y Ejecutar ahora.\n- Migración V66: tabla gestion.backup_tarea (dbVersion 66)."
 }
