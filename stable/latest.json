@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.17.0",
+    "version":  "0.18.0",
     "dbVersion":  64,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-14",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.17.0/rd-erp-update-0.17.0.zip",
-    "sha256":  "bf7731f9489fdf130482f38accca970fd97506ef56c296e9bb3513fd9c5789c1",
-    "notas":  "RD-ERP 0.17.0\n\n- Rappels a clientes (Fase 1): pantalla Ventas → Rappels.\n- Base neta del periodo (facturas menos rectificativas, sin rappels anteriores) e IVA medio ponderado.\n- Porcentaje o importe fijo, con límites y validaciones.\n- Genera factura rectificativa negativa (supedido RAPPEL), recibo negativo que reduce la deuda/riesgo y asiento 709/477/430.\n- PDF de la factura de rappel.\n- Migración V64: tabla gestion.rappel y cuenta contable 709.\n- Prueba smoke-rappels.ps1 (12 comprobaciones).\n"
+    "fecha":  "2026-12-15",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.18.0/rd-erp-update-0.18.0.zip",
+    "sha256":  "a1c6092242bef550522f74eaf7ce52eb9f2bb605b0c055ccfe8b67e24a843495",
+    "notas":  "RD-ERP 0.18.0\n\n- Nuevo pie legal configurable en Sistema → Aviso legal (solo ADMIN).\n- Texto común con campos automáticos de la empresa ({empresa}, {cif}, {direccion}, {telefono}, {email}, {web}, {registro}...).\n- Plantilla orientativa RGPD/LOPDGDD y confidencialidad editable, con vista previa y restauración.\n- Se aplica al pie de todos los PDF del ERP (facturas, presupuestos de taller, informes, libros y cuentas anuales) y de los emails.\n- Condiciones del presupuesto de taller ancladas al pie junto a firmas y totales.\n- Corrección de codificación UTF-8 en documentación y scripts.\n- Sin migración nueva: dbVersion 64."
 }
