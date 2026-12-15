@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.18.0",
-    "dbVersion":  64,
+    "version":  "0.19.0",
+    "dbVersion":  65,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-15",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.18.0/rd-erp-update-0.18.0.zip",
-    "sha256":  "a1c6092242bef550522f74eaf7ce52eb9f2bb605b0c055ccfe8b67e24a843495",
-    "notas":  "RD-ERP 0.18.0\n\n- Nuevo pie legal configurable en Sistema → Aviso legal (solo ADMIN).\n- Texto común con campos automáticos de la empresa ({empresa}, {cif}, {direccion}, {telefono}, {email}, {web}, {registro}...).\n- Plantilla orientativa RGPD/LOPDGDD y confidencialidad editable, con vista previa y restauración.\n- Se aplica al pie de todos los PDF del ERP (facturas, presupuestos de taller, informes, libros y cuentas anuales) y de los emails.\n- Condiciones del presupuesto de taller ancladas al pie junto a firmas y totales.\n- Corrección de codificación UTF-8 en documentación y scripts.\n- Sin migración nueva: dbVersion 64."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.19.0/rd-erp-update-0.19.0.zip",
+    "sha256":  "e2a47a27744412c88cf76f2fbd09962368a876fe1d4f99d5d481cae746dc602c",
+    "notas":  "RD-ERP 0.19.0\n\n- Nueva pantalla Sistema → Empresa (solo ADMIN) para editar los datos fiscales del cliente: razón social, CIF/NIF, dirección, contacto y datos registrales.\n- Logo de empresa PNG/JPG (máx. 2 MB) configurable desde Sistema → Empresa, con vista previa y opción de quitarlo.\n- El logo aparece en la cabecera de facturas, presupuestos y documento de pago de taller, informes, libros contables y cuentas anuales.\n- Los datos de empresa se usan también en el aviso legal configurable.\n- Corregido el título «DETALLE DEL PRESUPUESTO» del presupuesto de taller, que quedaba tapado por la tabla.\n- Migración V65: columnas logo y logo_content_type en gestion.empresa (dbVersion 65)."
 }
