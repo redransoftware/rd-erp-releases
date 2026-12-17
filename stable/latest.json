@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.21.0",
+    "version":  "0.21.1",
     "dbVersion":  67,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-17",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.0/rd-erp-update-0.21.0.zip",
-    "sha256":  "b3d062dfac9c52fb4be376955db43dc93478221c622c29b844bc47096c4940a5",
-    "notas":  "RD-ERP 0.21.0\n\n- Selector de sistema operativo al crear instalaciones: Windows x64 (.exe) o Linux Ubuntu/Debian (.tar.gz).\n- Instalador Linux con systemd que pregunta por PostgreSQL existente y no lo reinstala ni modifica.\n- Modo entrenamiento en Sistema -\u003e Modo entrenamiento: practicar con normalidad y borrar facturas, albaranes, pedidos, partes, tickets, recibos, movimientos de stock, asientos y registros fiscales de prueba conservando clientes, proveedores y artículos.\n- Migración V67: dbVersion 67."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.1/rd-erp-update-0.21.1.zip",
+    "sha256":  "501b868187b23c5400ca4ab7e31cde07caf5e290bf17bf58f0bfb02d27f3d7db",
+    "notas":  "RD-ERP 0.21.1\n\n- Modo entrenamiento: ahora también se puede activar cuando ya existen casos de prueba, escribiendo ENTRENAMIENTO.\n- Aviso claro de que los datos existentes se considerarán de prueba y se borrarán al pasar a producción.\n- Se conservan clientes, proveedores, artículos y demás maestros.\n- dbVersion 67 (sin migración nueva)."
 }
