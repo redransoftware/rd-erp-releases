@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.20.0",
-    "dbVersion":  66,
+    "version":  "0.21.0",
+    "dbVersion":  67,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-15",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.20.0/rd-erp-update-0.20.0.zip",
-    "sha256":  "f2275c4d2bdbef93edb42a53b3d589955fe7563e1be47d6d6b2e48c504f02d02",
-    "notas":  "RD-ERP 0.20.0\n\n- Nueva pantalla Sistema → Copias de seguridad (solo ADMIN) con botón Añadir tarea de backup.\n- Varias tareas programadas con nombre, día/hora de inicio, repetición (diaria, días de la semana, semanal, mensual o anual), ruta propia y retención por días.\n- Las copias de cada tarea se guardan como backup-\u003cbase\u003e-t\u003cid\u003e-\u003cfecha\u003e.dump y las anteriores a los días configurados se eliminan automáticamente.\n- Planificador interno que ejecuta pg_dump mientras el ERP está arrancado; incluye editar, eliminar y Ejecutar ahora.\n- Migración V66: tabla gestion.backup_tarea (dbVersion 66)."
+    "fecha":  "2026-12-17",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.0/rd-erp-update-0.21.0.zip",
+    "sha256":  "b3d062dfac9c52fb4be376955db43dc93478221c622c29b844bc47096c4940a5",
+    "notas":  "RD-ERP 0.21.0\n\n- Selector de sistema operativo al crear instalaciones: Windows x64 (.exe) o Linux Ubuntu/Debian (.tar.gz).\n- Instalador Linux con systemd que pregunta por PostgreSQL existente y no lo reinstala ni modifica.\n- Modo entrenamiento en Sistema -\u003e Modo entrenamiento: practicar con normalidad y borrar facturas, albaranes, pedidos, partes, tickets, recibos, movimientos de stock, asientos y registros fiscales de prueba conservando clientes, proveedores y artículos.\n- Migración V67: dbVersion 67."
 }
