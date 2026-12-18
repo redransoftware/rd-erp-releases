@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.21.1",
+    "version":  "0.21.2",
     "dbVersion":  67,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-17",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.1/rd-erp-update-0.21.1.zip",
-    "sha256":  "501b868187b23c5400ca4ab7e31cde07caf5e290bf17bf58f0bfb02d27f3d7db",
-    "notas":  "RD-ERP 0.21.1\n\n- Modo entrenamiento: ahora también se puede activar cuando ya existen casos de prueba, escribiendo ENTRENAMIENTO.\n- Aviso claro de que los datos existentes se considerarán de prueba y se borrarán al pasar a producción.\n- Se conservan clientes, proveedores, artículos y demás maestros.\n- dbVersion 67 (sin migración nueva)."
+    "fecha":  "2026-12-18",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.2/rd-erp-update-0.21.2.zip",
+    "sha256":  "7ef2e513965332fa73523b6369af1f6824cecb48ba6d406a4381c6b1e007cd16",
+    "notas":  "RD-ERP 0.21.2\n\n- Ficha de clientes y maestros con formato profesional: cabecera con iniciales y estado, secciones en tarjetas con fondo y campos diferenciados.\n- Forma de pago muestra el nombre en la ficha de clientes, proveedores, agentes y transportistas.\n- Instalador Linux: licencia legible por el servicio rderp y nueva ruta /opt/rd-erp/config/licencia.json para próximas instalaciones.\n- dbVersion 67 (sin migración nueva)."
 }
