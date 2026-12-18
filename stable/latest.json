@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.21.2",
+    "version":  "0.22.0",
     "dbVersion":  67,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-18",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.21.2/rd-erp-update-0.21.2.zip",
-    "sha256":  "7ef2e513965332fa73523b6369af1f6824cecb48ba6d406a4381c6b1e007cd16",
-    "notas":  "RD-ERP 0.21.2\n\n- Ficha de clientes y maestros con formato profesional: cabecera con iniciales y estado, secciones en tarjetas con fondo y campos diferenciados.\n- Forma de pago muestra el nombre en la ficha de clientes, proveedores, agentes y transportistas.\n- Instalador Linux: licencia legible por el servicio rderp y nueva ruta /opt/rd-erp/config/licencia.json para próximas instalaciones.\n- dbVersion 67 (sin migración nueva)."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.22.0/rd-erp-update-0.22.0.zip",
+    "sha256":  "8d67fd5d9fa2ef04aa08fedb3ae5a63fe384424ad185a01af399b17292eb62f7",
+    "notas":  "RD-ERP 0.22.0\n\n- Licencia anual con prueba gratuita de 30 días vinculada al ID de equipo.\n- Activación y renovación con código contra https://licencias.redransoftware.com (proyecto RD-ERP-Licencias).\n- Licencias firmadas v2 con equipo: una licencia de pago no se puede activar en otro equipo; liberación de equipo desde el panel.\n- Con licencia de pago caducada el ERP sigue funcionando pero se bloquean las actualizaciones hasta renovar.\n- Prueba caducada o licencia ausente/inválida en producción: solo SISTEMA visible y pantalla de activación.\n- Instaladores genéricos de prueba por perfil: Taller/SAT, Hostelería, Tienda/Retail, Almacén, Fabricación y Almacén + Fabricación.\n- Perfil ALMACEN_FABRICACION y dbVersion 67 (sin migración nueva)."
 }
