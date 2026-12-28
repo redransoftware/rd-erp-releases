@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.22.0",
-    "dbVersion":  67,
+    "version":  "0.23.0",
+    "dbVersion":  68,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-18",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.22.0/rd-erp-update-0.22.0.zip",
-    "sha256":  "8d67fd5d9fa2ef04aa08fedb3ae5a63fe384424ad185a01af399b17292eb62f7",
-    "notas":  "RD-ERP 0.22.0\n\n- Licencia anual con prueba gratuita de 30 días vinculada al ID de equipo.\n- Activación y renovación con código contra https://licencias.redransoftware.com (proyecto RD-ERP-Licencias).\n- Licencias firmadas v2 con equipo: una licencia de pago no se puede activar en otro equipo; liberación de equipo desde el panel.\n- Con licencia de pago caducada el ERP sigue funcionando pero se bloquean las actualizaciones hasta renovar.\n- Prueba caducada o licencia ausente/inválida en producción: solo SISTEMA visible y pantalla de activación.\n- Instaladores genéricos de prueba por perfil: Taller/SAT, Hostelería, Tienda/Retail, Almacén, Fabricación y Almacén + Fabricación.\n- Perfil ALMACEN_FABRICACION y dbVersion 67 (sin migración nueva)."
+    "fecha":  "2026-12-28",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.23.0/rd-erp-update-0.23.0.zip",
+    "sha256":  "1458e21c2526ab69906d734004b7599f91e3de47bd2e9ef1b1b15c3fdfaa0741",
+    "notas":  "RD-ERP 0.23.0\n\n- Importación de documentos de proveedor en Compras → Importar documento (todos los perfiles): PDF con texto y XML Facturae/UBL, plantillas por proveedor, revisión con el original al lado, cuadre ±0,05 € y control de duplicados.\n- Extracción de tablas de distribuidores (dos referencias, dos cantidades, moneda EUR, descuento %, descripciones partidas), cabecera (número/fecha/totales) y datos fiscales del proveedor junto al NIF.\n- Alta guiada de proveedor nuevo con los datos extraídos si el CIF no existe, y creación masiva de artículos pendientes con coste unitario neto (precio − descuento) y PVP al 0 % de margen.\n- Resultados: pedido de compra, albarán directo (nuevo), factura directa de servicios y factura de mercancía (albarán directo + factura); numproveedor e importacion_id en documentos y original adjunto.\n- Fichas de maestros con botón Ver en columna fija, ventana que permanece abierta hasta Cerrar y revisión de importación protegida frente a clics fuera.\n- Migración V68 (dbVersion 68); PDFBox 3.0.3 (Apache 2.0) y avisos de terceros; 56 comprobaciones en smoke-compras-importar.ps1."
 }
