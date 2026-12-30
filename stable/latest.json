@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.23.0",
-    "dbVersion":  68,
+    "version":  "0.24.0",
+    "dbVersion":  69,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-28",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.23.0/rd-erp-update-0.23.0.zip",
-    "sha256":  "1458e21c2526ab69906d734004b7599f91e3de47bd2e9ef1b1b15c3fdfaa0741",
-    "notas":  "RD-ERP 0.23.0\n\n- Importación de documentos de proveedor en Compras → Importar documento (todos los perfiles): PDF con texto y XML Facturae/UBL, plantillas por proveedor, revisión con el original al lado, cuadre ±0,05 € y control de duplicados.\n- Extracción de tablas de distribuidores (dos referencias, dos cantidades, moneda EUR, descuento %, descripciones partidas), cabecera (número/fecha/totales) y datos fiscales del proveedor junto al NIF.\n- Alta guiada de proveedor nuevo con los datos extraídos si el CIF no existe, y creación masiva de artículos pendientes con coste unitario neto (precio − descuento) y PVP al 0 % de margen.\n- Resultados: pedido de compra, albarán directo (nuevo), factura directa de servicios y factura de mercancía (albarán directo + factura); numproveedor e importacion_id en documentos y original adjunto.\n- Fichas de maestros con botón Ver en columna fija, ventana que permanece abierta hasta Cerrar y revisión de importación protegida frente a clics fuera.\n- Migración V68 (dbVersion 68); PDFBox 3.0.3 (Apache 2.0) y avisos de terceros; 56 comprobaciones en smoke-compras-importar.ps1."
+    "fecha":  "2026-12-30",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.24.0/rd-erp-update-0.24.0.zip",
+    "sha256":  "19debc2ca49ec804f7610d3313931bb80bafd31b97fdb720112afe39621b8cd0",
+    "notas":  "RD-ERP 0.24.0\n\n- Taller · Parte de trabajo PDF sin IVA para imprimir en el sitio: empresa con solo nombre, dirección, email y teléfono; cliente completo; equipo; líneas con precio y descuento sin IVA; total sin IVA y firmas. Botón Parte de trabajo PDF en el parte.\n- Onboarding: en instalaciones reales se solicita automáticamente la prueba gratuita de 30 días al primer arranque si no hay licencia y se muestra la pantalla de bienvenida con días restantes, acceso a configurar empresa, botón de Modo entrenamiento y opción de no volver a mostrarla (preferencia por usuario).\n- Incluye 0.23.0: importación de documentos de proveedor en Compras → Importar documento (PDF con texto y XML Facturae/UBL, plantillas, revisión, cuadre ±0,05 €, proveedor nuevo, artículos pendientes con coste, pedido/albarán directo/factura y original adjunto); fichas de maestros con botón Ver fijo y ventana persistente.\n- Migración V69 (dbVersion 69): preferencia de bienvenida oculta por usuario. Unifica la base de datos con los instaladores de prueba publicados el 30-12 (antes había dos compilaciones distintas etiquetadas 0.23.0, con dbVersion 68 y 69) y desbloquea las actualizaciones."
 }
