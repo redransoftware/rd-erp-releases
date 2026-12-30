@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.25.0",
+    "version":  "0.25.1",
     "dbVersion":  69,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-30",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.25.0/rd-erp-update-0.25.0.zip",
-    "sha256":  "a29d0b5e6bb610239afa66f9474f292e5e56d0aeff198381da6b0f8d28763bfd",
-    "notas":  "RD-ERP 0.25.0\n\n- Actualización desde el navegador también en Linux (systemd): botón Instalar ahora en Sistema → Actualizaciones igual que en Windows. El servidor ejecuta un actualizador root-owned mediante unidades systemd, hace copia de seguridad, sustituye el jar, reinicia y comprueba salud con rollback si falla.\n- Instalaciones Linux nuevas: el instalador deja el actualizador web preparado automáticamente.\n- Instalaciones Linux existentes: tras actualizar a 0.25.0, la pantalla Sistema → Actualizaciones muestra un comando de configuración única para ejecutar como root por SSH; después el botón Instalar ahora queda operativo.\n- Se mantiene el actualizador manual scripts/actualizar-cliente.sh como respaldo.\n- Sin migración nueva: dbVersion 69."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.25.1/rd-erp-update-0.25.1.zip",
+    "sha256":  "eb6a598f21e07823e43a902afdf69df3181aa34420a0b8a818a57ed4d0f00eb6",
+    "notas":  "RD-ERP 0.25.1\n\n- Corrige el actualizador manual Linux: Info-ZIP devuelve código 1 cuando el ZIP solo avisa de rutas con barras invertidas de Windows y el script lo interpretaba como ZIP no válido. Ahora acepta el aviso y valida manifest.json y rd-erp.jar antes de continuar.\n- Los ZIP de actualización se generan con rutas con / para evitar el aviso en Linux.\n- Sin migración nueva: dbVersion 69. Incluye todas las novedades de 0.25.0 (actualización desde el navegador en Linux con systemd)."
 }
