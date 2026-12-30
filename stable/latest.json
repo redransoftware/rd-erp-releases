@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.24.0",
+    "version":  "0.25.0",
     "dbVersion":  69,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-30",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.24.0/rd-erp-update-0.24.0.zip",
-    "sha256":  "19debc2ca49ec804f7610d3313931bb80bafd31b97fdb720112afe39621b8cd0",
-    "notas":  "RD-ERP 0.24.0\n\n- Taller · Parte de trabajo PDF sin IVA para imprimir en el sitio: empresa con solo nombre, dirección, email y teléfono; cliente completo; equipo; líneas con precio y descuento sin IVA; total sin IVA y firmas. Botón Parte de trabajo PDF en el parte.\n- Onboarding: en instalaciones reales se solicita automáticamente la prueba gratuita de 30 días al primer arranque si no hay licencia y se muestra la pantalla de bienvenida con días restantes, acceso a configurar empresa, botón de Modo entrenamiento y opción de no volver a mostrarla (preferencia por usuario).\n- Incluye 0.23.0: importación de documentos de proveedor en Compras → Importar documento (PDF con texto y XML Facturae/UBL, plantillas, revisión, cuadre ±0,05 €, proveedor nuevo, artículos pendientes con coste, pedido/albarán directo/factura y original adjunto); fichas de maestros con botón Ver fijo y ventana persistente.\n- Migración V69 (dbVersion 69): preferencia de bienvenida oculta por usuario. Unifica la base de datos con los instaladores de prueba publicados el 30-12 (antes había dos compilaciones distintas etiquetadas 0.23.0, con dbVersion 68 y 69) y desbloquea las actualizaciones."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.25.0/rd-erp-update-0.25.0.zip",
+    "sha256":  "a29d0b5e6bb610239afa66f9474f292e5e56d0aeff198381da6b0f8d28763bfd",
+    "notas":  "RD-ERP 0.25.0\n\n- Actualización desde el navegador también en Linux (systemd): botón Instalar ahora en Sistema → Actualizaciones igual que en Windows. El servidor ejecuta un actualizador root-owned mediante unidades systemd, hace copia de seguridad, sustituye el jar, reinicia y comprueba salud con rollback si falla.\n- Instalaciones Linux nuevas: el instalador deja el actualizador web preparado automáticamente.\n- Instalaciones Linux existentes: tras actualizar a 0.25.0, la pantalla Sistema → Actualizaciones muestra un comando de configuración única para ejecutar como root por SSH; después el botón Instalar ahora queda operativo.\n- Se mantiene el actualizador manual scripts/actualizar-cliente.sh como respaldo.\n- Sin migración nueva: dbVersion 69."
 }
