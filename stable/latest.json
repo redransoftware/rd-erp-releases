@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.25.1",
+    "version":  "0.26.0",
     "dbVersion":  69,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-30",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.25.1/rd-erp-update-0.25.1.zip",
-    "sha256":  "eb6a598f21e07823e43a902afdf69df3181aa34420a0b8a818a57ed4d0f00eb6",
-    "notas":  "RD-ERP 0.25.1\n\n- Corrige el actualizador manual Linux: Info-ZIP devuelve código 1 cuando el ZIP solo avisa de rutas con barras invertidas de Windows y el script lo interpretaba como ZIP no válido. Ahora acepta el aviso y valida manifest.json y rd-erp.jar antes de continuar.\n- Los ZIP de actualización se generan con rutas con / para evitar el aviso en Linux.\n- Sin migración nueva: dbVersion 69. Incluye todas las novedades de 0.25.0 (actualización desde el navegador en Linux con systemd)."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.26.0/rd-erp-update-0.26.0.zip",
+    "sha256":  "9c28c2270407eb0bdd20ab0b2862fa308525a4513926a7cf9508be5483c13b81",
+    "notas":  "RD-ERP 0.26.0\n\n- Taller/SAT · Parte de trabajo PDF actualizado: incluye el logo de la empresa y mantiene solo nombre, dirección, email y teléfono (sin CIF, web ni pie legal).\n- Cliente reducido a nombre y código (sin dirección, CIF, teléfonos, email ni web).\n- Las líneas ya no muestran el operario; mantienen tipo, descripción, cantidad/horas, precio, descuento e importe sin IVA.\n- Estética con color azul como las facturas: barra de cabecera, cajas y cabecera de tabla en azul, filas alternas y banda azul del total sin IVA.\n- Sin migración nueva: dbVersion 69."
 }
