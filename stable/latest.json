@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.27.0",
+    "version":  "0.28.0",
     "dbVersion":  70,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-31",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.27.0/rd-erp-update-0.27.0.zip",
-    "sha256":  "11d9fcb90e4b327ab643c1d5b5629efa7b8e1382dac25b97b48f583faf19087b",
-    "notas":  "RD-ERP 0.27.0\n\n- Taller/SAT · Mantenimiento preventivo (Fase 1): planes por cliente con frecuencia configurable (cada N días, cada N semanas en día fijo, cada N meses), descuento editable en cada plan y precio/hora global (40 €/h); reprogramación de próxima visita con motivo; equipos con subtipo/alias/IP/SO/ubicación.\n- Visitas de mantenimiento con checklist por equipo, trabajos, incidencias, consejos y notas para la próxima revisión; informe completo de la revisión en PDF e historial.\n- Notas de cobro trimestrales NO fiscales (sin IVA, marcadas «NO VÁLIDO COMO FACTURA»), una por cliente y trimestre, con líneas de mantenimiento e incidencias manuales, estados Borrador/Enviada/Cobrada y pantalla de Cobros. Se activa en Taller → Configuración con el ajuste de ADMIN «Permitir notas de cobro no fiscales» (desactivado por defecto); la facturación legal con IVA no cambia.\n- Migración V70 (dbVersion 70): tablas de mantenimiento, planes, visitas y notas de cobro; equipos ampliados."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.28.0/rd-erp-update-0.28.0.zip",
+    "sha256":  "59d38744c41e8c10c2e1a32fa0d662bb7ee26a577dc9ddf3ec417de6613dd15d",
+    "notas":  "RD-ERP 0.28.0\n\n- Taller/SAT · Mantenimiento: cada informe tiene código INF-AAAA-NNNN visible en el PDF y en la línea de la nota (por ejemplo «Informe INF-2027-0002 · 08/01/2027 - Mantenimiento Remoto»).\n- Nuevo trabajo puntual con informe: en Mantenimiento → Visitas → Nuevo trabajo puntual (cliente, fecha, técnico y equipos revisados). Se cierra, genera INFORME DE TRABAJO PUNTUAL y añade la línea a la nota como «... - Trabajo puntual».\n- Descarga ZIP conjunta: botón «Descargar ZIP (nota + informes)» en la nota y botón ZIP en el listado; incluye el PDF de la nota y un PDF por cada informe enlazado a sus líneas.\n- Sin migración nueva: dbVersion 70. Incluye 0.27.0 (mantenimiento preventivo y notas de cobro no fiscales)."
 }
