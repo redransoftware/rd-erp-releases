@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.26.0",
-    "dbVersion":  69,
+    "version":  "0.27.0",
+    "dbVersion":  70,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-30",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.26.0/rd-erp-update-0.26.0.zip",
-    "sha256":  "9c28c2270407eb0bdd20ab0b2862fa308525a4513926a7cf9508be5483c13b81",
-    "notas":  "RD-ERP 0.26.0\n\n- Taller/SAT · Parte de trabajo PDF actualizado: incluye el logo de la empresa y mantiene solo nombre, dirección, email y teléfono (sin CIF, web ni pie legal).\n- Cliente reducido a nombre y código (sin dirección, CIF, teléfonos, email ni web).\n- Las líneas ya no muestran el operario; mantienen tipo, descripción, cantidad/horas, precio, descuento e importe sin IVA.\n- Estética con color azul como las facturas: barra de cabecera, cajas y cabecera de tabla en azul, filas alternas y banda azul del total sin IVA.\n- Sin migración nueva: dbVersion 69."
+    "fecha":  "2026-12-31",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.27.0/rd-erp-update-0.27.0.zip",
+    "sha256":  "11d9fcb90e4b327ab643c1d5b5629efa7b8e1382dac25b97b48f583faf19087b",
+    "notas":  "RD-ERP 0.27.0\n\n- Taller/SAT · Mantenimiento preventivo (Fase 1): planes por cliente con frecuencia configurable (cada N días, cada N semanas en día fijo, cada N meses), descuento editable en cada plan y precio/hora global (40 €/h); reprogramación de próxima visita con motivo; equipos con subtipo/alias/IP/SO/ubicación.\n- Visitas de mantenimiento con checklist por equipo, trabajos, incidencias, consejos y notas para la próxima revisión; informe completo de la revisión en PDF e historial.\n- Notas de cobro trimestrales NO fiscales (sin IVA, marcadas «NO VÁLIDO COMO FACTURA»), una por cliente y trimestre, con líneas de mantenimiento e incidencias manuales, estados Borrador/Enviada/Cobrada y pantalla de Cobros. Se activa en Taller → Configuración con el ajuste de ADMIN «Permitir notas de cobro no fiscales» (desactivado por defecto); la facturación legal con IVA no cambia.\n- Migración V70 (dbVersion 70): tablas de mantenimiento, planes, visitas y notas de cobro; equipos ampliados."
 }
