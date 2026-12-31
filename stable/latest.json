@@ -1,8 +1,8 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.28.0",
-    "dbVersion":  70,
+    "version":  "0.29.0",
+    "dbVersion":  71,
     "minVersion":  "0.1.0",
     "modulos":  [
                     "VENTAS",
@@ -21,7 +21,7 @@
                     "SISTEMA"
                 ],
     "fecha":  "2026-12-31",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.28.0/rd-erp-update-0.28.0.zip",
-    "sha256":  "59d38744c41e8c10c2e1a32fa0d662bb7ee26a577dc9ddf3ec417de6613dd15d",
-    "notas":  "RD-ERP 0.28.0\n\n- Taller/SAT · Mantenimiento: cada informe tiene código INF-AAAA-NNNN visible en el PDF y en la línea de la nota (por ejemplo «Informe INF-2027-0002 · 08/01/2027 - Mantenimiento Remoto»).\n- Nuevo trabajo puntual con informe: en Mantenimiento → Visitas → Nuevo trabajo puntual (cliente, fecha, técnico y equipos revisados). Se cierra, genera INFORME DE TRABAJO PUNTUAL y añade la línea a la nota como «... - Trabajo puntual».\n- Descarga ZIP conjunta: botón «Descargar ZIP (nota + informes)» en la nota y botón ZIP en el listado; incluye el PDF de la nota y un PDF por cada informe enlazado a sus líneas.\n- Sin migración nueva: dbVersion 70. Incluye 0.27.0 (mantenimiento preventivo y notas de cobro no fiscales)."
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.29.0/rd-erp-update-0.29.0.zip",
+    "sha256":  "3c347e601329554befb4daebbce4674a00a2e068475528e296375590e92f185c",
+    "notas":  "RD-ERP 0.29.0\n\n- Taller/SAT · Equipos: ficha detallada con procesador, memoria RAM, sistema operativo, servicios que corre, programas que ejecuta, tareas programadas, backups y notas del equipo (texto largo).\n- Botón «Ver ficha» en Taller → Equipos: vista completa del equipo por secciones, con revisiones de mantenimiento (y acceso a su informe PDF) e historial de partes.\n- Migración V71 (dbVersion 71): nuevos campos de detalle en los equipos."
 }
