@@ -1,7 +1,7 @@
 {
     "producto":  "RD-ERP",
     "canal":  "stable",
-    "version":  "0.30.0",
+    "version":  "0.30.1",
     "dbVersion":  72,
     "minVersion":  "0.1.0",
     "modulos":  [
@@ -20,8 +20,8 @@
                     "ETIQUETAS",
                     "SISTEMA"
                 ],
-    "fecha":  "2026-12-31",
-    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.30.0/rd-erp-update-0.30.0.zip",
-    "sha256":  "4fa92693f808f9fa9b85c6df14f010b1dc1a60d33bb7310899c2c2e60a6d3de4",
-    "notas":  "RD-ERP 0.30.0\n\n- Taller/SAT · Ficha de equipos orientada por instalación: Taller → Configuración permite elegir Taller (vehículos/máquinas), SAT (equipos informáticos) o Mixto (según el tipo).\n- El formulario, el listado y la vista Ver ficha ya no mezclan campos: en Taller solo aparecen matrícula, bastidor, año, km y datos de vehículo; en SAT solo IP, sistema operativo, procesador, RAM, servicios, programas, tareas, backups y notas; en Mixto se adapta al tipo elegido.\n- Migración V72 (dbVersion 72): orientación en taller_config con detección automática en instalaciones existentes según sus equipos (SION queda orientada a SAT)."
+    "fecha":  "2027-01-01",
+    "url":  "https://github.com/redransoftware/rd-erp-releases/releases/download/v0.30.1/rd-erp-update-0.30.1.zip",
+    "sha256":  "de43b0192c08a60c7ac47758a47750e3fb87f373deb5a9045556ec41ffd29faf",
+    "notas":  "RD-ERP 0.30.1\n\n- Corregido el error al añadir puntos a plantillas de revisión de mantenimiento: la entidad de auditoría usaba un nombre de 21 caracteres y la columna admite 20. Ahora usa TALLER_MANT_PLANT. Añadir/editar/borrar puntos y crear/editar plantillas funciona correctamente.\n- Sin migración nueva: dbVersion 72."
 }
